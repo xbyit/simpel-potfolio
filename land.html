@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>xbyit</title>
+    <script src="https://kit.fontawesome.com/e6f85728ee.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            display: grid;
+            place-items: center;
+            padding: 20px;
+            font-family:  Brush Script MT, cursive;
+            background: linear-gradient(-45deg, #71c882, #015498, #000000);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            width: 100%;
+            max-width: 360px;
+            padding: 32px 28px;
+            border-radius: 24px;
+            text-align: center;
+            background: rgba(9, 25, 48, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(110, 195, 255, 0.3);
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.55),
+                inset 0 0 24px rgba(0, 180, 255, 0.1);
+        }
+
+        .avatar {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 16px;
+            box-shadow: 10px 4px 18px rgba(22, 30, 26, 0.35);
+        }
+
+        .greeting {
+            font-style: italic;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(90deg, #00b4ff, #14f195);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .howiam {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 8px;
+        }
+        .howiam-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 10px 20px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #e8f1ff;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(160, 205, 255, 0.3);
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .howiam-btn:hover {
+            transform: translateY(-2px);
+            border-color: #14f195;
+            box-shadow: 0 0 16px rgba(20, 241, 149, 0.25);
+        }
+        .howiam-btn i {
+            font-size: 1.2rem;
+            color: #14f195;
+        }
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 13px 20px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #e8f1ff;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(160, 205, 255, 0.3);
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            border-color: #14f195;
+            box-shadow: 0 0 16px rgba(20, 241, 149, 0.25);
+        }
+
+        .social-btn i {
+            font-size: 1.2rem;
+            color: #14f195;
+        }
+        .myprojects {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 8px;
+        }
+        .myprojects-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 10px 20px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #e8f1ff;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(160, 205, 255, 0.3);
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .myprojects-btn:hover {
+            transform: translateY(-2px);
+            border-color: #14f195;
+            box-shadow: 0 0 16px rgba(20, 241, 149, 0.25);
+        }
+        .myprojects-btn i {
+            font-size: 1.2rem;
+            color: #14f195;
+        }
+    </style>
+</head>
+<body>
+    <div class="glass-card">
+        <img class="avatar" src="183768599.jfif" alt="xbyit avatar">
+        <p class="greeting">hi</p>
+        <div class="howiam">
+            <a href="how.html" target="_blank" rel="noopener noreferrer" class="howiam-btn">
+                <i class="fa-solid fa-question"></i>
+                <span>How I am</span>
+            </a>
+        </div>
+        <div class="myprojects">
+            <a href="pro.html" target="_blank" rel="noopener noreferrer" class="myprojects-btn">
+                <i class="fa-solid fa-code"></i>
+                <span>My Projects</span>
+            </a>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/xbyit" target="_blank" rel="noopener noreferrer" class="social-btn">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+            </a>
+            <a href="https://www.instagram.com/malaouighoussel/" target="_blank" rel="noopener noreferrer" class="social-btn">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+        
+    </div>
+    <p>made with love ❤️ by xbyit</p>
+</body>
+</html>

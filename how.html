@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How I Am</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            display: grid;
+            place-items: center;
+            padding: 20px;
+            font-family:  Monaco ;
+            background: linear-gradient(-45deg, #71c882, #015498, #000000);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .glass-card {
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 28px;
+            border-radius: 24px;
+            text-align: center;
+            background: rgba(9, 25, 48, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(110, 195, 255, 0.3);
+            box-shadow:
+                0 20px 50px rgba(0, 0, 0, 0.55),
+                inset 0 0 24px rgba(0, 180, 255, 0.1);
+        }
+        h1 {
+            color: #14f195;
+        }
+        p {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <div class="glass-card">
+        <h1>How Is xbyit ? </h1>
+        <br>
+        <p>Developer and creator building personal web pages, tools, and coding projects under the handle xbyit, with 10 public repositories on GitHub and active community channels on Telegram. Focused on clean front-end presentation, interactive UI styling, and practical utilities.</p>
+    </div>
+    
+    <p>made with love ❤️ by xbyit</p>
+</body>
+</html>
